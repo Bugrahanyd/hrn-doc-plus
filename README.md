@@ -5,7 +5,8 @@ Native Kotlin + Jetpack Compose, about 23k lines, with JVM unit tests.
 
 > Built with Claude Code assistance. / Claude Code yardımıyla geliştirildi.
 
-![Screenshot placeholder](docs/screenshot-1.png)
+![HRN DOC+ side panel](docs/hrndoc-panel.webp)
+![Pixel+ canvas with layers and palette](docs/hrndoc-pixel.webp)
 <!-- Ekran görüntüsü: docs/ klasörüne koyup bu satırı güncelle. -->
 
 ## English
