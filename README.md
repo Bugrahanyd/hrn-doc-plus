@@ -7,7 +7,6 @@ Native Kotlin + Jetpack Compose, about 23k lines, with JVM unit tests.
 
 ![HRN DOC+ side panel](docs/hrndoc-panel.webp)
 ![Pixel+ canvas with layers and palette](docs/hrndoc-pixel.webp)
-<!-- Ekran görüntüsü: docs/ klasörüne koyup bu satırı güncelle. -->
 
 ## English
 
