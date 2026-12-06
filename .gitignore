@@ -1,0 +1,16 @@
+# derleme çıktıları
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+# makineye özel / gizli
+local.properties
+imza/
+*.jks
+*.keystore
+.idea/
+*.iml
+captures/
+# ekran görüntüleri (yerel)
+ekran-goruntuleri/

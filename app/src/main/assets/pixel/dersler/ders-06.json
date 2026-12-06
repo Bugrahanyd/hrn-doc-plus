@@ -1,0 +1,149 @@
+{
+  "id": "ders-06",
+  "sira": 6,
+  "baslik": "Yürüme ve koşu",
+  "hedef": "Oyunda en çok görülecek döngüyü kurmak.",
+  "kartlar": [
+    {
+      "baslik": "Yürümenin pozları",
+      "metin": [
+        "Önemli pozlar: temas (ön ayak yere değer), en alçak, geçiş (bacaklar yan yana), en yüksek.",
+        "Sonra her şeyi öteki bacakla tekrarla.",
+        "Kuklada yakın kol-bacak turuncu, uzak olanlar mavi (derinliği renkle gösterme)."
+      ],
+      "ornek": "d6-yuru",
+      "soru": {
+        "soru": "Gövde hangi pozda en aşağıdadır?",
+        "secenekler": [
+          "Temastan hemen sonra (en alçak)",
+          "Geçişte",
+          "En yüksekte"
+        ],
+        "dogru": 0,
+        "aciklama": "Ayak yere basınca ağırlık iner; gövde en alçak pozda en aşağıdadır."
+      }
+    },
+    {
+      "baslik": "Kollar karşı bacakla",
+      "metin": [
+        "Sağ bacak öndeyken sol kol öndedir; kol her zaman karşı bacakla sallanır.",
+        "Aynı taraf kol ve bacak birlikte giderse yürüyüş robot gibi durur."
+      ],
+      "ornek": "d6-kol-bacak",
+      "soru": {
+        "soru": "Yakın bacak öndeyken yakın kol nerededir?",
+        "secenekler": [
+          "Önde",
+          "Arkada",
+          "Yanda sabit"
+        ],
+        "dogru": 1,
+        "aciklama": "Kol karşı bacakla eşleşir; yakın bacak öndeyse yakın kol geride."
+      }
+    },
+    {
+      "baslik": "Koşunun 4 pozu",
+      "metin": [
+        "Sıçrama (iki ayak havada), düşüş (en geniş), temas (ön bacak düz), toparlanma (en alçak).",
+        "Sonra öteki bacakla tekrar: 8 kare, kare başı 80 ms.",
+        "Gövde öne eğik, kollar dirsekten bükük."
+      ],
+      "ornek": "d6-kos",
+      "soru": {
+        "soru": "Koşuda iki ayağın da havada olduğu poz hangisi?",
+        "secenekler": [
+          "Temas",
+          "Sıçrama",
+          "Toparlanma"
+        ],
+        "dogru": 1,
+        "aciklama": "Sıçrama, koşuyu yürümeden ayıran havada kalma anıdır."
+      }
+    },
+    {
+      "baslik": "Kare azalınca süre uzar",
+      "metin": [
+        "8 karelik koşudan toparlanmayı atınca 6 kare, sıçramayı da atınca 4 kare kalır.",
+        "4 karede süreyi iki katına çıkar (80 ms yerine 160 ms); hareket yine okunur."
+      ],
+      "ornek": "d6-kos-4",
+      "soru": {
+        "soru": "Kareleri yarıya indirince kare süresine ne olur?",
+        "secenekler": [
+          "Yarıya iner",
+          "İki katına çıkar",
+          "Aynı kalır"
+        ],
+        "dogru": 1,
+        "aciklama": "Toplam döngü süresi aynı kalsın diye her kare iki kat uzun gösterilir."
+      }
+    },
+    {
+      "baslik": "Koşuyu yürümeden türet",
+      "metin": [
+        "Yürüme temasını al: gövdeyi öne eğ, adımı uzat, kolları bük, hızlandır.",
+        "Önce detaysız kuklayla oynat, sonra karakteri giydir; iş yarıya iner."
+      ],
+      "ornek": "d6-turet",
+      "soru": {
+        "soru": "Yürümeden koşu türetirken gövdeye ne olur?",
+        "secenekler": [
+          "Geriye yaslanır",
+          "Öne eğilir",
+          "Hiç değişmez"
+        ],
+        "dogru": 1,
+        "aciklama": "Öne eğik gövde hız ve itme hissi verir."
+      }
+    }
+  ],
+  "prova": {
+    "soru": "8 karelik koşuyu 4 kareye indirince kare süresi ne olmalı?",
+    "secenekler": [
+      "Yarısı: 40 ms",
+      "İki katı: 160 ms",
+      "Aynı: 80 ms"
+    ],
+    "dogru": 1,
+    "aciklama": "Kare sayısı yarıya inince her kare iki kat uzun gösterilir (80 → 160 ms)."
+  },
+  "odev": {
+    "baslik": "Altı karelik koşu",
+    "metin": [
+      "Önce detaysız bir kuklayla 6 karelik koşu çiz (48x48, kare başı 80-100 ms).",
+      "Oynayınca karakterini üstüne giydir.",
+      "İstersen ayrı dosyada 6 karelik yürüme de yap (100-120 ms)."
+    ],
+    "ad": "odev-6-kosu",
+    "genislik": 48,
+    "yukseklik": 48,
+    "tur": "karakter",
+    "kareSayisi": 6,
+    "sureMs": 90,
+    "etiketler": [
+      {
+        "ad": "kos",
+        "ilk": 0,
+        "son": 5,
+        "dongu": true
+      }
+    ],
+    "kontrol": {
+      "kareSayisi": [
+        6,
+        6
+      ],
+      "sureMs": [
+        80,
+        100
+      ],
+      "farkliKareler": true,
+      "boy": [
+        26,
+        38
+      ],
+      "yetim": "uyari"
+    }
+  },
+  "kaynak": "S11 Walk Cycle, S11 Run Cycle, SLY PB8, SLY PB60, SLY PB64 (kukla şablon)"
+}

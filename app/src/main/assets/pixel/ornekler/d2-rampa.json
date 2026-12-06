@@ -1,0 +1,31 @@
+{
+  "ad": "d2-rampa",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 16,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    15
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 2,
+      "sureMs": [
+        1000,
+        1000,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "5 renklik rampa",
+    "tek renk",
+    "rampayla gölge"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

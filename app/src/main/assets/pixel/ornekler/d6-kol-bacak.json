@@ -1,0 +1,29 @@
+{
+  "ad": "d6-kol-bacak",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    45
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        1400,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "yanlış: aynı taraf",
+    "doğru: karşı taraf"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

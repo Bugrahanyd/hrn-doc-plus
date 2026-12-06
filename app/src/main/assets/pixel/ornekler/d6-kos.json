@@ -1,0 +1,41 @@
+{
+  "ad": "d6-kos",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    45
+  ],
+  "animasyonlar": [
+    {
+      "ad": "kos",
+      "ilk": 0,
+      "son": 7,
+      "sureMs": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "sıçrama",
+    "düşüş",
+    "temas",
+    "toparlanma",
+    "sıçrama (öteki bacak)",
+    "düşüş (öteki bacak)",
+    "temas (öteki bacak)",
+    "toparlanma (öteki bacak)"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

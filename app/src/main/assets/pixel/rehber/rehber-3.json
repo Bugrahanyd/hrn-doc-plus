@@ -1,0 +1,103 @@
+{
+  "id": "rehber-3",
+  "sira": 3,
+  "karakter": "Levi",
+  "zorluk": "Zor",
+  "genislik": 48,
+  "yukseklik": 48,
+  "renkSiniri": 14,
+  "ozet": "48x48 karede ~32 px boyunda pelerinli bir figür çizeceksin. Yaklaşık 14 renk, rampalar ton kaydırmalı.",
+  "ornekAd": "Ayla (özgün örnek karakter)",
+  "adimlar": [
+    {
+      "id": "siluet",
+      "baslik": "Siluet",
+      "yonerge": "Tek renkle biçimi doldur; karakter ~32 px boy. Pelerinin kenarı siluete hareket katsın.",
+      "tarif": "Levi: kısa boylu, düz duruşlu; omuzlardan dizlere inen pelerin, kısa düz saç, belde iki yanda kılıç kabzaları.",
+      "ornek": "r3-siluet",
+      "kontrol": {
+        "tekRenk": true,
+        "boy": [
+          28,
+          36
+        ],
+        "yetim": "uyari",
+        "bosAlan": "uyari"
+      }
+    },
+    {
+      "id": "palet",
+      "baslik": "Rampalı palet",
+      "yonerge": "Her malzeme için koyudan açığa bir rampa yap; koyuya giderken mora, açığa giderken sarıya kay.",
+      "tarif": "Levi: koyu yeşil pelerin, kahverengi deri kayışlar, beyaz gömlek, açık ten, gri-gümüş metal, siyah saç.",
+      "ornek": "r3-palet",
+      "kontrol": {
+        "paletRenk": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "id": "renk",
+      "baslik": "Renk",
+      "yonerge": "Her bölgeyi rampasının orta rengiyle düz boya.",
+      "tarif": "Levi: pelerin ve ceket yeşil-kahve, gömlek ve kravat beyaz, kayışlar vücudu çapraz sarar.",
+      "ornek": "r3-renk",
+      "kontrol": {
+        "enFazlaRenk": 14,
+        "enAzRenk": 5,
+        "yetim": "uyari",
+        "bosAlan": "uyari"
+      }
+    },
+    {
+      "id": "golge",
+      "baslik": "Gölge",
+      "yonerge": "Işık sol üstten. Sağ yanlara ve pelerin kıvrımlarına rampanın koyu tonlarını koy; sol üste bir açık ton.",
+      "tarif": "Levi: pelerin kıvrımları dikey koyu çizgiler; kâkül alnına gölge düşürür.",
+      "ornek": "r3-golge",
+      "kontrol": {
+        "enFazlaRenk": 14,
+        "enAzRenk": 8,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "hat",
+      "baslik": "Seçici dış hat",
+      "yonerge": "Dış hattı siyah yerine her bölgenin en koyu rengiyle çiz; ışık alan sol üst kenarda bir ton aç.",
+      "tarif": "Levi: pelerinin hattı koyu yeşil, ten hattı koyu kahve; ışıklı omuzda hat açılır.",
+      "ornek": "r3-hat",
+      "kontrol": {
+        "enFazlaRenk": 14,
+        "ciftHat": true,
+        "halkaEnAzRenk": 3,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "idle",
+      "baslik": "4 karelik idle",
+      "yonerge": "Gövde 2. karede 1 px insin, 4. karede kalksın. Pelerin aynı hareketi bir kare geriden yapsın.",
+      "tarif": "Levi: kollar kavuşturulmuş ya da yanda; pelerin ucu gövdenin arkasından bir kare geç iner.",
+      "ornek": "r3-idle",
+      "kontrol": {
+        "kareSayisi": [
+          4,
+          4
+        ],
+        "farkliKareler": true,
+        "enFazlaRenk": 14,
+        "sureMs": [
+          120,
+          250
+        ],
+        "boy": [
+          28,
+          36
+        ]
+      }
+    }
+  ]
+}

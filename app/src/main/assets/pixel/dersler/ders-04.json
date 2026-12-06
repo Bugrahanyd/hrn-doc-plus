@@ -1,0 +1,150 @@
+{
+  "id": "ders-04",
+  "sira": 4,
+  "baslik": "Siluet ve karakter tasarımı",
+  "hedef": "Ana karakterin okunur siluetini ve model sheet'ini kurmak.",
+  "kartlar": [
+    {
+      "baslik": "Siluet önce gelir",
+      "metin": [
+        "Siluet (tek renkle doldurulmuş dış biçim) izleyicinin ilk gördüğü şeydir.",
+        "İyi bir karakter renksiz, tek renk hâlinde bile tanınır."
+      ],
+      "ornek": "d4-siluet",
+      "soru": {
+        "soru": "Siluet testi neye bakar?",
+        "secenekler": [
+          "Renklerin uyumuna",
+          "Tek renkte biçimin tanınmasına",
+          "Dış hattın kalınlığına"
+        ],
+        "dogru": 1,
+        "aciklama": "Renk yokken de karakter tanınıyorsa biçim güçlüdür."
+      }
+    },
+    {
+      "baslik": "Güçlü tanınma öğesi",
+      "metin": [
+        "Siluete onu hemen tanıtan bir öğe ekle: sivri saç, uzun atkı, büyük şapka gibi.",
+        "Bu öğe karanlıkta ve hızlı dövüşte de karakteri ayırt ettirir."
+      ],
+      "ornek": "d4-taninma",
+      "soru": {
+        "soru": "Hangi siluet daha akılda kalır?",
+        "secenekler": [
+          "Yuvarlak, öğesiz baş",
+          "Sivri saç ve savrulan atkı",
+          "İkisi aynı"
+        ],
+        "dogru": 1,
+        "aciklama": "Belirgin bir öğe siluete kimlik verir."
+      }
+    },
+    {
+      "baslik": "Tehlike dili",
+      "metin": [
+        "Yuvarlak biçimler dost, sivri ve keskin biçimler tehlikeli okunur.",
+        "Boss'larda uzun uzuv, diken ve yılan biçimi kullan."
+      ],
+      "ornek": "d4-tehlike",
+      "soru": {
+        "soru": "Bir boss'u tehlikeli göstermek için hangisi?",
+        "secenekler": [
+          "Yumuşak, yuvarlak hatlar",
+          "Sivri, keskin kenarlar",
+          "Pastel renkler"
+        ],
+        "dogru": 1,
+        "aciklama": "Keskin kenarlar ve dikenler göze \"tehlike\" der."
+      }
+    },
+    {
+      "baslik": "Siluet, renk, gölge, hat",
+      "metin": [
+        "Çizim sırası: siluet, büyük alanlara taban renk, ışık ve gölge, en sonda dış hat ve detay.",
+        "Detaya erken girme; biçim oturmadan detay boşa gider."
+      ],
+      "ornek": "d4-sira",
+      "soru": {
+        "soru": "Taban renkten hemen sonra ne gelir?",
+        "secenekler": [
+          "Dış hat",
+          "Işık ve gölge",
+          "Animasyon"
+        ],
+        "dogru": 1,
+        "aciklama": "Önce büyük ışık-gölge alanları bloklanır, detay ve hat sona kalır."
+      }
+    },
+    {
+      "baslik": "Model sheet",
+      "metin": [
+        "Model sheet (karakterin tüm sabit bilgilerini toplayan tek sayfa): duruş, siluet, palet şeridi, birkaç ifade.",
+        "Her yeni animasyonda bu sayfayı aç, renkleri buradan pipetle al."
+      ],
+      "ornek": "d4-model",
+      "soru": {
+        "soru": "Model sheet ne işe yarar?",
+        "secenekler": [
+          "Karakter zamanla \"kaymasın\" diye",
+          "Oyunu hızlandırmak için",
+          "Dış hattı otomatik çizmek için"
+        ],
+        "dogru": 0,
+        "aciklama": "Aynı sayfadan çalışınca karakter her animasyonda aynı kalır."
+      }
+    }
+  ],
+  "prova": {
+    "soru": "Siluet oyunda en çok hangi anda işe yarar?",
+    "secenekler": [
+      "Menüde",
+      "Karanlık arenada, hızlı dövüşte",
+      "Yükleme ekranında"
+    ],
+    "dogru": 1,
+    "aciklama": "Detay görünmediğinde karakteri biçiminden tanırsın."
+  },
+  "odev": {
+    "baslik": "Altı siluet, bir seçim",
+    "metin": [
+      "48x48 karelerde 6 farklı tek renk siluet çiz (karakter ~32 px boy).",
+      "Birini seç ve 7. karede renklendir.",
+      "İstersen ayrı bir dosyada model sheet yap: duruş, palet şeridi, 3 ifade."
+    ],
+    "ad": "odev-4-siluet",
+    "genislik": 48,
+    "yukseklik": 48,
+    "tur": "karakter",
+    "kareSayisi": 7,
+    "sureMs": 400,
+    "etiketler": [
+      {
+        "ad": "siluetler",
+        "ilk": 0,
+        "son": 5,
+        "dongu": false
+      },
+      {
+        "ad": "secilen",
+        "ilk": 6,
+        "son": 6,
+        "dongu": false
+      }
+    ],
+    "kontrol": {
+      "kareSayisi": [
+        7,
+        7
+      ],
+      "farkliKareler": true,
+      "boy": [
+        28,
+        36
+      ],
+      "yetim": "uyari",
+      "bosAlan": "uyari"
+    }
+  },
+  "kaynak": "S11 Character Design 1, S11 Portraits (çizim sırası), DY (çevir ve gri yap testi)"
+}

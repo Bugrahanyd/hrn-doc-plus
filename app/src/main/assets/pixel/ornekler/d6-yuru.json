@@ -1,0 +1,41 @@
+{
+  "ad": "d6-yuru",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    45
+  ],
+  "animasyonlar": [
+    {
+      "ad": "yuru",
+      "ilk": 0,
+      "son": 7,
+      "sureMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "temas",
+    "en alçak",
+    "geçiş",
+    "en yüksek",
+    "temas (öteki bacak)",
+    "en alçak",
+    "geçiş",
+    "en yüksek"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

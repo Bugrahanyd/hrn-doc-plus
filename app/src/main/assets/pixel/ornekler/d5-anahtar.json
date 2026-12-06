@@ -1,0 +1,33 @@
+{
+  "ad": "d5-anahtar",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "salin",
+      "ilk": 0,
+      "son": 3,
+      "sureMs": [
+        260,
+        140,
+        260,
+        140
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "anahtar",
+    "ara",
+    "anahtar",
+    "ara"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

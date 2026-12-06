@@ -1,0 +1,31 @@
+{
+  "ad": "d5-easing",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 24,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    23
+  ],
+  "animasyonlar": [
+    {
+      "ad": "git-gel",
+      "ilk": 0,
+      "son": 7,
+      "sureMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "dongu": true
+    }
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

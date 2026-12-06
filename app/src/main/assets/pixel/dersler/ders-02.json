@@ -1,0 +1,163 @@
+{
+  "id": "ders-02",
+  "sira": 2,
+  "baslik": "Palet ve ton kaydırma",
+  "hedef": "Dango ve Ringo'nun renk dünyasını kuran kendi paletini yapmak.",
+  "kartlar": [
+    {
+      "baslik": "Rampa nedir?",
+      "metin": [
+        "Rampa (koyudan açığa sıralı renk dizisi) bir yüzeyin gölgeden ışığa giden renkleridir.",
+        "Parlaklık her adımda düzenli artsın; 5 renk çoğu iş için yeter."
+      ],
+      "ornek": "d2-rampa",
+      "soru": {
+        "soru": "Rampada renkler nasıl sıralanır?",
+        "secenekler": [
+          "Rastgele",
+          "Koyudan açığa",
+          "Doygundan soluğa"
+        ],
+        "dogru": 1,
+        "aciklama": "Rampa koyudan açığa düzenli giden bir dizidir."
+      }
+    },
+    {
+      "baslik": "Ton kaydırma",
+      "metin": [
+        "Ton kaydırma (koyulaşırken rengin tonunu da çevirmek) renkleri canlı tutar.",
+        "Koyuya giderken mora, açığa giderken sarıya kay; adım başı en fazla 20 derece.",
+        "Sadece siyah ve beyaz katmak rengi çamurlaştırır."
+      ],
+      "ornek": "d2-ton",
+      "soru": {
+        "soru": "Turuncu bir rampanın koyu ucu hangi yöne kaymalı?",
+        "secenekler": [
+          "Mora-kırmızıya",
+          "Yeşile",
+          "Griye"
+        ],
+        "dogru": 0,
+        "aciklama": "Gölgeler soğuğa (mora) kayar; böylece hem koyu hem canlı kalır."
+      }
+    },
+    {
+      "baslik": "Ortadaki renk en canlı",
+      "metin": [
+        "Rampanın ortasındaki renk en doygun (en canlı) olsun.",
+        "Doygunluk uçlara doğru düşer ama hiç tamamen gri olmaz."
+      ],
+      "ornek": "d2-doygun",
+      "soru": {
+        "soru": "5 renklik rampada en doygun renk kaçıncı sırada durur?",
+        "secenekler": [
+          "1. (en koyu)",
+          "3. (ortada)",
+          "5. (en açık)"
+        ],
+        "dogru": 1,
+        "aciklama": "Orta ton en canlıdır; uçlarda doygunluk düşer."
+      }
+    },
+    {
+      "baslik": "Hem parlak hem doygun olmaz",
+      "metin": [
+        "Çok parlak ve çok doygun renk bir arada göz yorar, \"neon\" gibi bağırır.",
+        "Parlaklık arttıkça doygunluğu biraz düşür."
+      ],
+      "ornek": "d2-parlak",
+      "soru": {
+        "soru": "Rampanın açık ucunda doygunluğa ne yaparsın?",
+        "secenekler": [
+          "Artırırım",
+          "Biraz düşürürüm",
+          "Hiç dokunmam"
+        ],
+        "dogru": 1,
+        "aciklama": "Açık ve çok doygun renk neon gibi durur; doygunluğu düşürünce göz dinlenir."
+      }
+    },
+    {
+      "baslik": "Sıcak ve soğuk",
+      "metin": [
+        "Sıcak renk (kırmızı-turuncu-sarı) öne çıkar, soğuk renk (mavi-mor) geri çekilir.",
+        "Dango sıcak turuncu, Ringo soğuk mavi-mor: renk çemberinde karşılıklı, birbirini güçlendirir."
+      ],
+      "ornek": "d2-sicak-soguk",
+      "soru": {
+        "soru": "Turuncunun renk çemberindeki karşılığı hangisi?",
+        "secenekler": [
+          "Mavi-mor",
+          "Kırmızı",
+          "Sarı"
+        ],
+        "dogru": 0,
+        "aciklama": "Karşılıklı (tamamlayıcı) renkler yan yana en güçlü kontrastı verir."
+      }
+    }
+  ],
+  "prova": {
+    "soru": "5 renklik rampada en koyu ve en açık renk neden daha soluktur?",
+    "secenekler": [
+      "Doygunluk uçlarda düşer, ortası en canlı kalır",
+      "Uçlara gri karıştırmak zorunludur",
+      "Uçlar hep beyaz ve siyahtır"
+    ],
+    "dogru": 0,
+    "aciklama": "En canlı renk ortada (3. sırada) durur; uçlarda doygunluk biraz azalır ama sıfır olmaz."
+  },
+  "odev": {
+    "baslik": "Dört rampa, dört top",
+    "metin": [
+      "5 renklik 4 rampa yap: gövde (nötr), Dango (sıcak), Ringo (soğuk), gece (mor-lacivert).",
+      "Her rampayla bir kareye 16x16 bir top gölgele. Toplam palet en fazla 24 renk."
+    ],
+    "ad": "odev-2-rampalar",
+    "genislik": 16,
+    "yukseklik": 16,
+    "tur": "karakter",
+    "kareSayisi": 4,
+    "sureMs": 400,
+    "etiketler": [
+      {
+        "ad": "notr",
+        "ilk": 0,
+        "son": 0,
+        "dongu": false
+      },
+      {
+        "ad": "dango",
+        "ilk": 1,
+        "son": 1,
+        "dongu": false
+      },
+      {
+        "ad": "ringo",
+        "ilk": 2,
+        "son": 2,
+        "dongu": false
+      },
+      {
+        "ad": "gece",
+        "ilk": 3,
+        "son": 3,
+        "dongu": false
+      }
+    ],
+    "kontrol": {
+      "enFazlaRenk": 24,
+      "enAzRenk": 12,
+      "paletRenk": [
+        15,
+        24
+      ],
+      "kareSayisi": [
+        4,
+        4
+      ],
+      "farkliKareler": true,
+      "yetim": "uyari"
+    }
+  },
+  "kaynak": "SLY PB1, S11 Shading, Lospec paletleri (Resurrect 64, Vitality 32)"
+}

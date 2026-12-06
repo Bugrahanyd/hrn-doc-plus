@@ -1,0 +1,29 @@
+{
+  "ad": "d3-alttan",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        1400,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "üstten ışık",
+    "alttan turuncu ışık"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

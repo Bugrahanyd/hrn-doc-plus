@@ -1,0 +1,29 @@
+{
+  "ad": "r1-kirp",
+  "tur": "karakter",
+  "kareGenislik": 16,
+  "kareYukseklik": 16,
+  "duzen": "satir",
+  "pivot": [
+    8,
+    15
+  ],
+  "animasyonlar": [
+    {
+      "ad": "kirp",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        2200,
+        140
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "açık",
+    "kırp"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

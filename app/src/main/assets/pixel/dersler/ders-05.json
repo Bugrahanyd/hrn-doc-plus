@@ -1,0 +1,148 @@
+{
+  "id": "ders-05",
+  "sira": 5,
+  "baslik": "Animasyon temelleri ve bekleme (idle)",
+  "hedef": "İlk canlı karakter: nefes alan bekleme animasyonu.",
+  "kartlar": [
+    {
+      "baslik": "Her şey zamanlama",
+      "metin": [
+        "Az kareyle iyi animasyonun sırrı zamanlamadır (her karenin ekranda kalma süresi).",
+        "Aynı 4 çizim, tepede uzun beklenince ağırlık kazanır. ms = milisaniye; 1000 ms = 1 saniye."
+      ],
+      "ornek": "d5-zamanlama",
+      "soru": {
+        "soru": "Topun tepede asılı kalmış gibi durması için ne yaparsın?",
+        "secenekler": [
+          "Tepe karesinin süresini uzatırım",
+          "Daha çok renk eklerim",
+          "Topu büyütürüm"
+        ],
+        "dogru": 0,
+        "aciklama": "Uzun süren kare göze \"bekleme\" olarak okunur."
+      }
+    },
+    {
+      "baslik": "Anahtar kare ve ara kare",
+      "metin": [
+        "Anahtar kare (hareketi tanımlayan önemli poz) önce çizilir; hareket yalnız onlarla da okunmalı.",
+        "Ara kare (iki anahtar arasındaki geçiş) sonra eklenir; fazlası hareketi ağırlaştırır."
+      ],
+      "ornek": "d5-anahtar",
+      "soru": {
+        "soru": "Önce hangileri çizilir?",
+        "secenekler": [
+          "Ara kareler",
+          "Anahtar kareler",
+          "Fark etmez"
+        ],
+        "dogru": 1,
+        "aciklama": "Anahtar kareler hareketi kurar, ara kareler onu yumuşatır."
+      }
+    },
+    {
+      "baslik": "Onion skin",
+      "metin": [
+        "Onion skin (önceki ve sonraki kareyi soluk gösterme) ara kareyi doğru yere koymanı sağlar.",
+        "Soluk kareye bakarak ne kadar ilerlediğini görürsün."
+      ],
+      "ornek": "d5-onion",
+      "soru": {
+        "soru": "Onion skin ekranda neyi gösterir?",
+        "secenekler": [
+          "Önceki kareyi soluk olarak",
+          "Paleti",
+          "Dış hattı"
+        ],
+        "dogru": 0,
+        "aciklama": "Soluk kare referanstır; çıktıya girmez."
+      }
+    },
+    {
+      "baslik": "Easing: hızlan, yavaşla",
+      "metin": [
+        "Gerçekte hiçbir şey sabit hızla gitmez; easing (hızlanıp yavaşlama) ekle.",
+        "Kareler arası mesafe hızı anlatır: uçlarda sık, ortada seyrek."
+      ],
+      "ornek": "d5-easing",
+      "soru": {
+        "soru": "Alttaki top neden daha canlı görünür?",
+        "secenekler": [
+          "Uçlarda yavaşlayıp ortada hızlanıyor",
+          "Rengi mavi",
+          "Daha çok karesi var"
+        ],
+        "dogru": 0,
+        "aciklama": "İki top da aynı kare sayısında; fark yalnız aralıklarda."
+      }
+    },
+    {
+      "baslik": "2 ve 4 karelik idle",
+      "metin": [
+        "En basit idle (bekleme animasyonu) 2 kare: gövde 1 px iner, sonra kalkar.",
+        "4 kareye çıkınca saç ya da pelerin bir kare geriden gelir; karakter canlanır."
+      ],
+      "ornek": "r3-idle",
+      "soru": {
+        "soru": "Pelerinin bir kare geriden gelmesi neyi sağlar?",
+        "secenekler": [
+          "Daha az renk",
+          "Daha canlı, doğal hareket",
+          "Daha hızlı oyun"
+        ],
+        "dogru": 1,
+        "aciklama": "Gecikmeli takip eden parça (ikincil hareket) ağırlık ve canlılık katar."
+      }
+    }
+  ],
+  "prova": {
+    "soru": "Sadece yukarı-aşağı oynayan idle neden sıkıcı görünür?",
+    "secenekler": [
+      "Tek yönlü hareket mekanik durur; ikincil hareket yok",
+      "Çok yavaş oynar",
+      "Kare sayısı çok fazladır"
+    ],
+    "dogru": 0,
+    "aciklama": "Saç, pelerin ya da kolların geriden gelmesi ve biraz yatay hareket idle'ı canlandırır."
+  },
+  "odev": {
+    "baslik": "Nefes alan karakter",
+    "metin": [
+      "Önce 2 kare çiz: gövde 1 px aşağı, sonra yukarı.",
+      "Sonra 4 kareye çıkar: saç ya da pelerin bir kare geriden gelsin.",
+      "48x48, kare başı 150-200 ms. Bitince oyunda dene."
+    ],
+    "ad": "odev-5-idle",
+    "genislik": 48,
+    "yukseklik": 48,
+    "tur": "karakter",
+    "kareSayisi": 4,
+    "sureMs": 180,
+    "etiketler": [
+      {
+        "ad": "bekle",
+        "ilk": 0,
+        "son": 3,
+        "dongu": true
+      }
+    ],
+    "kontrol": {
+      "kareSayisi": [
+        4,
+        4
+      ],
+      "sureMs": [
+        150,
+        200
+      ],
+      "farkliKareler": true,
+      "boy": [
+        28,
+        36
+      ],
+      "yetim": "uyari",
+      "ciftHat": true
+    }
+  },
+  "kaynak": "S11 Character Idle, S11 Planning, S11 Easings, SLY PB8, SLY PB60"
+}

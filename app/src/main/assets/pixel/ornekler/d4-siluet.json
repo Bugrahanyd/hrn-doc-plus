@@ -1,0 +1,31 @@
+{
+  "ad": "d4-siluet",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 2,
+      "sureMs": [
+        1200,
+        1200,
+        1200
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "yuvarlak dost",
+    "sivri saçlı çocuk",
+    "dikenli yaratık"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

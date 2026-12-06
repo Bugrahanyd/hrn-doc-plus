@@ -1,0 +1,24 @@
+{
+  "ad": "r3-renk",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    47
+  ],
+  "animasyonlar": [
+    {
+      "ad": "kare",
+      "ilk": 0,
+      "son": 0,
+      "sureMs": [
+        1000
+      ],
+      "dongu": true
+    }
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

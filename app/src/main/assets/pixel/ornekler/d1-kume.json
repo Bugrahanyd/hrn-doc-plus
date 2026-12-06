@@ -1,0 +1,29 @@
+{
+  "ad": "d1-kume",
+  "tur": "karakter",
+  "kareGenislik": 16,
+  "kareYukseklik": 16,
+  "duzen": "satir",
+  "pivot": [
+    8,
+    15
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        1200,
+        1200
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "gürültülü",
+    "temiz kümeler"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

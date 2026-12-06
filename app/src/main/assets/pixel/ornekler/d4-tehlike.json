@@ -1,0 +1,29 @@
+{
+  "ad": "d4-tehlike",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        1400,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "yuvarlak: dost",
+    "sivri: tehlike"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

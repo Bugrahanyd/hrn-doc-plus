@@ -1,0 +1,72 @@
+{
+  "id": "rehber-1",
+  "sira": 1,
+  "karakter": "Kirby",
+  "zorluk": "Kolay",
+  "genislik": 16,
+  "yukseklik": 16,
+  "renkSiniri": 4,
+  "ozet": "16x16 karede yuvarlak, sevimli bir karakter çizeceksin. En fazla 4 renk.",
+  "ornekAd": "Fıstık (özgün örnek karakter)",
+  "adimlar": [
+    {
+      "id": "siluet",
+      "baslik": "Siluet",
+      "yonerge": "Tek renkle dış biçimi doldur. Yalnız biçime bak, detay yok.",
+      "tarif": "Kirby: neredeyse tam yuvarlak gövde, iki yanda kısa yuvarlak kollar, altta iki büyük oval ayak.",
+      "ornek": "r1-siluet",
+      "kontrol": {
+        "tekRenk": true,
+        "boy": [
+          12,
+          16
+        ],
+        "yetim": "uyari",
+        "bosAlan": "uyari"
+      }
+    },
+    {
+      "id": "renk",
+      "baslik": "Renk",
+      "yonerge": "Büyük alanları taban renkle boya, gözleri koy. Gerekirse bir gölge tonu ekle.",
+      "tarif": "Kirby: açık pembe gövde, koyu kırmızı ayaklar, dikey oval koyu mavi gözler, yanaklarda pembe allık.",
+      "ornek": "r1-renk",
+      "kontrol": {
+        "enFazlaRenk": 4,
+        "enAzRenk": 2,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "hat",
+      "baslik": "Dış hat",
+      "yonerge": "Dış kenara 1 px koyu hat çek. 2x2 koyu blok bırakma.",
+      "tarif": "Kirby: hat koyu ve ince; gövdenin, kolların ve ayakların çevresini sarar.",
+      "ornek": "r1-hat",
+      "kontrol": {
+        "enFazlaRenk": 4,
+        "ciftHat": true,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "kirp",
+      "baslik": "Göz kırpma",
+      "yonerge": "İkinci kare ekle: gözleri kapalı çiz. İlk kare uzun, kırpma kısa kalsın.",
+      "tarif": "Kirby: kırparken oval gözler ince yatay çizgiye döner; gerisi aynı kalır.",
+      "ornek": "r1-kirp",
+      "kontrol": {
+        "kareSayisi": [
+          2,
+          2
+        ],
+        "farkliKareler": true,
+        "enFazlaRenk": 4,
+        "sureMs": [
+          80,
+          4000
+        ]
+      }
+    }
+  ]
+}

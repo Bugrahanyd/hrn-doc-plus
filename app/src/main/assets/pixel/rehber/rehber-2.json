@@ -1,0 +1,98 @@
+{
+  "id": "rehber-2",
+  "sira": 2,
+  "karakter": "Gon",
+  "zorluk": "Orta",
+  "genislik": 32,
+  "yukseklik": 32,
+  "renkSiniri": 10,
+  "ozet": "32x32 karede sivri saçlı bir çocuk çizeceksin. Yaklaşık 8 renk, gölge tek ışık kaynağından.",
+  "ornekAd": "Poyraz (özgün örnek karakter)",
+  "adimlar": [
+    {
+      "id": "siluet",
+      "baslik": "Siluet",
+      "yonerge": "Tek renkle biçimi doldur. Sivri saç siluette hemen okunmalı.",
+      "tarif": "Gon: yukarı dikilmiş, uçları sivri, gür saç; kısa gövde, şort, iri botlar; sırtında olta.",
+      "ornek": "r2-siluet",
+      "kontrol": {
+        "tekRenk": true,
+        "boy": [
+          24,
+          32
+        ],
+        "yetim": "uyari",
+        "bosAlan": "uyari"
+      }
+    },
+    {
+      "id": "palet",
+      "baslik": "Palet",
+      "yonerge": "Çizmeden önce paleti hazırla: her bölgeye bir taban ve bir gölge rengi, bir de hat rengi.",
+      "tarif": "Gon: siyah saç (uçlara doğru koyu yeşil), yeşil ceket, yeşil şort, açık ten, kahverengi bot, koyu gözler.",
+      "ornek": "r2-palet",
+      "kontrol": {
+        "paletRenk": [
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "id": "duz",
+      "baslik": "Düz renk",
+      "yonerge": "Her bölgeyi tek taban renkle boya. Henüz gölge yok.",
+      "tarif": "Gon: saç, yüz, ceket, şort ve botlar ayrı düz alanlar; gözler iri ve yuvarlak.",
+      "ornek": "r2-duz",
+      "kontrol": {
+        "enFazlaRenk": 10,
+        "enAzRenk": 5,
+        "yetim": "uyari",
+        "bosAlan": "uyari"
+      }
+    },
+    {
+      "id": "golge",
+      "baslik": "Gölge",
+      "yonerge": "Işık sol üstten gelsin. Her bölgenin sağ ve alt tarafına gölge rengini koy.",
+      "tarif": "Gon: saç tutamlarının alt-sağ yanı koyu, yüzde kâkülün altında gölge, ceketin sağ yanı koyu.",
+      "ornek": "r2-golge",
+      "kontrol": {
+        "enFazlaRenk": 10,
+        "enAzRenk": 7,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "hat",
+      "baslik": "Dış hat",
+      "yonerge": "Dış kenara 1 px koyu hat çek; köşelerde çift kalınlık bırakma.",
+      "tarif": "Gon: saç uçları hat ile keskin biter; hat koyu, neredeyse siyah.",
+      "ornek": "r2-hat",
+      "kontrol": {
+        "enFazlaRenk": 10,
+        "ciftHat": true,
+        "yetim": "uyari"
+      }
+    },
+    {
+      "id": "idle",
+      "baslik": "2 karelik idle",
+      "yonerge": "Kareyi kopyala; ikinci karede baş ve gövdeyi 1 px aşağı al, ayaklar yerinde kalsın.",
+      "tarif": "Gon: nefes alırken omuzlar ve baş hafifçe iner; botlar yerden kalkmaz.",
+      "ornek": "r2-idle",
+      "kontrol": {
+        "kareSayisi": [
+          2,
+          2
+        ],
+        "farkliKareler": true,
+        "enFazlaRenk": 10,
+        "sureMs": [
+          150,
+          800
+        ]
+      }
+    }
+  ]
+}

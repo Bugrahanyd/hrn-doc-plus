@@ -1,0 +1,29 @@
+{
+  "ad": "d2-sicak-soguk",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 16,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    15
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        1400,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "nötr",
+    "sıcak + soğuk"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

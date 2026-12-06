@@ -1,0 +1,24 @@
+{
+  "ad": "r2-palet",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "kare",
+      "ilk": 0,
+      "son": 0,
+      "sureMs": [
+        1000
+      ],
+      "dongu": true
+    }
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

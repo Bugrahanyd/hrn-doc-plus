@@ -1,0 +1,29 @@
+{
+  "ad": "r3-golge",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    47
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        900,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "düz renk",
+    "gölgeli"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

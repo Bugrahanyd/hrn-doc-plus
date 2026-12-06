@@ -1,0 +1,25 @@
+{
+  "ad": "d4-model",
+  "tur": "karakter",
+  "kareGenislik": 64,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    32,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "sayfa",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        2400,
+        160
+      ],
+      "dongu": true
+    }
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

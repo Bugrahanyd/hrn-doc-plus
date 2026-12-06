@@ -1,0 +1,157 @@
+{
+  "id": "ders-03",
+  "sira": 3,
+  "baslik": "Işık ve gölge",
+  "hedef": "Hacim veren gölge ve gerilim veren ışık kurmak.",
+  "kartlar": [
+    {
+      "baslik": "Tek ışık kaynağı",
+      "metin": [
+        "Önce ışığın nereden geldiğini seç; varsayılan sol üst.",
+        "Sahnedeki her şey aynı yönden ışık alsın, yoksa resim dağılır."
+      ],
+      "ornek": "d3-tek-isik",
+      "soru": {
+        "soru": "Işık sol üstten geliyorsa gölge nerede olur?",
+        "secenekler": [
+          "Sol üstte",
+          "Sağ altta",
+          "Her yerde eşit"
+        ],
+        "dogru": 1,
+        "aciklama": "Gölge ışığın tersine, sağ alt tarafa düşer."
+      }
+    },
+    {
+      "baslik": "Yüzler düz renk",
+      "metin": [
+        "Her yüzeyi çoğunlukla tek düz renkle boya.",
+        "İnce bantlarla geçiş (gradyan) yapmak pikseli bulanık ve \"plastik\" gösterir."
+      ],
+      "ornek": "d3-duz-yuz",
+      "soru": {
+        "soru": "Küpün her yüzü kaç ana renkle boyanmalı?",
+        "secenekler": [
+          "Bir",
+          "Dört-beş bant",
+          "Her piksel ayrı"
+        ],
+        "dogru": 0,
+        "aciklama": "Düz yüzler net okunur; bant bant geçiş kirli görünür."
+      }
+    },
+    {
+      "baslik": "Işığın türleri",
+      "metin": [
+        "Sırayla ekle: taban renk, kendi gölgesi, yansıyan ışık (yerden sekip gelen hafif ışık), parlak nokta, düşen gölge.",
+        "Düşen gölgenin (yere vuran gölge) kenarı serttir."
+      ],
+      "ornek": "d3-isik-turleri",
+      "soru": {
+        "soru": "Yansıyan ışık nereye konur?",
+        "secenekler": [
+          "Işıklı tarafın ortasına",
+          "Gölgeli tarafın kenarına",
+          "Topun tam tepesine"
+        ],
+        "dogru": 1,
+        "aciklama": "Yerden seken ışık gölgenin dış kenarını hafifçe aydınlatır."
+      }
+    },
+    {
+      "baslik": "Alttan ışık = korku",
+      "metin": [
+        "Işık alttan gelince gölgeler yukarı döner, yüz ürkütücü olur.",
+        "Renkli (turuncu, mor) alttan ışık gerilim sahnelerinde çok güçlüdür."
+      ],
+      "ornek": "d3-alttan",
+      "soru": {
+        "soru": "Alttan ışıkta kaş ve burnun gölgesi nereye düşer?",
+        "secenekler": [
+          "Aşağıya",
+          "Yukarıya",
+          "Hiç gölge olmaz"
+        ],
+        "dogru": 1,
+        "aciklama": "Işık aşağıdan gelince gölgeler yukarı, alına doğru düşer."
+      }
+    },
+    {
+      "baslik": "Dither'ı az kullan",
+      "metin": [
+        "Dither (iki rengi satranç deseniyle karıştırmak) yeni renk eklemeden geçiş yapar.",
+        "Yalnız renk sınırında ince bir şerit yeter; her yere koyarsan resim karıncalanır."
+      ],
+      "ornek": "d3-dither",
+      "soru": {
+        "soru": "Dither en iyi nerede işe yarar?",
+        "secenekler": [
+          "Her yüzeyde",
+          "İki renk bandının sınırında",
+          "Dış hatta"
+        ],
+        "dogru": 1,
+        "aciklama": "Sınırdaki ince dither geçişi yumuşatır; fazlası gürültü yapar."
+      }
+    }
+  ],
+  "prova": {
+    "soru": "Düşen gölgenin kenarı sert mi yumuşak mı olur?",
+    "secenekler": [
+      "Sert",
+      "Yumuşak",
+      "Hiç kenarı olmaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Yere düşen gölge sert kenarlıdır; nesnenin kendi gölgesi ise daha yumuşak geçer."
+  },
+  "odev": {
+    "baslik": "Küp ve top, iki ışıkla",
+    "metin": [
+      "32x32 kareye bir küp ve bir top çiz; her birini iki kez: üstten ışık ve alttan renkli ışık.",
+      "Alttan ışık için Dango turuncusunu ya da Ringo morunu kullan. Toplam 4 kare."
+    ],
+    "ad": "odev-3-isik",
+    "genislik": 32,
+    "yukseklik": 32,
+    "tur": "karakter",
+    "kareSayisi": 4,
+    "sureMs": 400,
+    "etiketler": [
+      {
+        "ad": "kup-ust",
+        "ilk": 0,
+        "son": 0,
+        "dongu": false
+      },
+      {
+        "ad": "kup-alt",
+        "ilk": 1,
+        "son": 1,
+        "dongu": false
+      },
+      {
+        "ad": "kure-ust",
+        "ilk": 2,
+        "son": 2,
+        "dongu": false
+      },
+      {
+        "ad": "kure-alt",
+        "ilk": 3,
+        "son": 3,
+        "dongu": false
+      }
+    ],
+    "kontrol": {
+      "kareSayisi": [
+        4,
+        4
+      ],
+      "farkliKareler": true,
+      "enFazlaRenk": 16,
+      "yetim": "uyari"
+    }
+  },
+  "kaynak": "S11 Shading, S11 Illumination Techniques, DY"
+}

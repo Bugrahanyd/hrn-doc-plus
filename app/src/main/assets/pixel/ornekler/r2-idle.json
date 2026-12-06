@@ -1,0 +1,29 @@
+{
+  "ad": "r2-idle",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    30
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 1,
+      "sureMs": [
+        450,
+        450
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "nefes ver",
+    "nefes al (1 px aşağı)"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

@@ -1,0 +1,33 @@
+{
+  "ad": "r3-idle",
+  "tur": "karakter",
+  "kareGenislik": 48,
+  "kareYukseklik": 48,
+  "duzen": "satir",
+  "pivot": [
+    24,
+    44
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 3,
+      "sureMs": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "duruş",
+    "gövde iner",
+    "pelerin iner",
+    "gövde kalkar"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

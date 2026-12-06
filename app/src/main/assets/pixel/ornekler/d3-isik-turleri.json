@@ -1,0 +1,35 @@
+{
+  "ad": "d3-isik-turleri",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 4,
+      "sureMs": [
+        900,
+        900,
+        900,
+        900,
+        1500
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "taban renk",
+    "kendi gölgesi",
+    "yansıyan ışık",
+    "parlak nokta",
+    "düşen gölge"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}

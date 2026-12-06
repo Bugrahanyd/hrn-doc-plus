@@ -1,0 +1,33 @@
+{
+  "ad": "d4-sira",
+  "tur": "karakter",
+  "kareGenislik": 32,
+  "kareYukseklik": 32,
+  "duzen": "satir",
+  "pivot": [
+    16,
+    31
+  ],
+  "animasyonlar": [
+    {
+      "ad": "bekle",
+      "ilk": 0,
+      "son": 3,
+      "sureMs": [
+        900,
+        900,
+        900,
+        1400
+      ],
+      "dongu": true
+    }
+  ],
+  "kareAdlari": [
+    "siluet",
+    "taban renk",
+    "ışık ve gölge",
+    "dış hat ve detay"
+  ],
+  "palet": "ornek",
+  "surum": 1
+}
